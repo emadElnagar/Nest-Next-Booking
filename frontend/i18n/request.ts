@@ -9,14 +9,16 @@ export default getRequestConfig(async () => {
   const acceptLanguage = (await headers()).get("accept-language");
 
   const locale =
-    savedLocale === "ar" || savedLocale === "en"
+    savedLocale === "ar" || savedLocale === "en" || savedLocale === "fr"
       ? savedLocale
       : acceptLanguage?.toLowerCase().startsWith("ar")
         ? "ar"
-        : "en";
+        : acceptLanguage?.toLowerCase().startsWith("fr")
+          ? "fr"
+          : "en";
 
   return {
     locale,
-    messages: (await import(`../messages/${locale}.json`)).default,
+    messages: (await import(`../dictionaries/${locale}.json`)).default,
   };
 });
