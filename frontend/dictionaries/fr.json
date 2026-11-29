@@ -1,0 +1,9 @@
+{
+  "Navbar": {
+    "home": "Accueil",
+    "rooms": "Chambres",
+    "amenities": "Équipements",
+    "gallery": "Galerie",
+    "contact": "Contact"
+  }
+}
