@@ -41,7 +41,7 @@ export default function Navbar() {
   const navLinks = [
     { name: t("home"), href: "/" },
     { name: t("rooms"), href: "/rooms" },
-    { name: t("about"), href: "/about" },
+    { name: t("gallery"), href: "/gallery" },
     { name: t("contact"), href: "/contact" },
   ];
 
