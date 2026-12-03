@@ -9,6 +9,7 @@ import { AuthorizationModule } from './authorization/authorization.module';
 import { RoomsModule } from './rooms/rooms.module';
 import { BookingsModule } from './bookings/bookings.module';
 import { RoomTypeModule } from './room-type/room-type.module';
+import { SettingsModule } from './settings/settings.module';
 
 @Module({
   imports: [
@@ -31,6 +32,7 @@ import { RoomTypeModule } from './room-type/room-type.module';
     RoomsModule,
     BookingsModule,
     RoomTypeModule,
+    SettingsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
