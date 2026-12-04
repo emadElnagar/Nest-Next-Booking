@@ -38,6 +38,7 @@ export class RoomTypesController {
           }),
           new FileTypeValidator({
             fileType: /^image\/(jpeg|jpg|png|webp)$/,
+            skipMagicNumbersValidation: true,
           }),
         ],
         fileIsRequired: true,

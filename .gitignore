@@ -3,6 +3,7 @@ node_modules/
 /out/
 .next/
 /dist/
+uploads/
 yarn.lock
 .env
 dist/
