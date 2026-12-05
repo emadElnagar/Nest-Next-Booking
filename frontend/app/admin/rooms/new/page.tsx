@@ -63,11 +63,11 @@ export default function CreateRoomPage() {
             className="mb-3 inline-flex items-center gap-2 text-sm text-gray-500 transition hover:text-yellow-600"
           >
             <ArrowLeft size={16} />
-            Back to Rooms
+            Back to room types
           </Link>
 
           <h1 className="text-3xl font-semibold text-gray-900">
-            Create New Room
+            Create New Room Type
           </h1>
 
           <p className="mt-2 text-gray-500">Add a new room to your hotel.</p>
@@ -87,23 +87,23 @@ export default function CreateRoomPage() {
             </div>
 
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
-              {/* ROOM NUMBER */}
+              {/* ROOM NAME */}
               <div>
                 <label className="mb-2 block text-sm font-medium text-gray-700">
-                  Room Number
+                  Room Name
                 </label>
 
                 <input
                   type="text"
-                  placeholder="e.g. 301"
+                  placeholder="Enter room name"
                   className="h-14 w-full rounded-2xl border border-gray-200 bg-gray-50 px-4 text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-yellow-500 focus:bg-white"
                 />
               </div>
 
-              {/* ROOM TYPE */}
+              {/* BED TYPE */}
               <div>
                 <label className="mb-2 block text-sm font-medium text-gray-700">
-                  Room Type
+                  Bed Type
                 </label>
 
                 <div className="relative">
@@ -117,20 +117,16 @@ export default function CreateRoomPage() {
                     className="h-14 w-full appearance-none rounded-2xl border border-gray-200 bg-gray-50 pl-12 pr-4 text-gray-900 outline-none transition focus:border-yellow-500 focus:bg-white"
                   >
                     <option value="" disabled>
-                      Select room type
+                      Select bed type
                     </option>
-
-                    <option value="single">Single Room</option>
-
-                    <option value="double">Double Room</option>
-
-                    <option value="deluxe">Deluxe Room</option>
-
-                    <option value="suite">Suite</option>
-
-                    <option value="family">Family Room</option>
-
-                    <option value="presidential">Presidential Suite</option>
+                    <option value="single">Single</option>
+                    <option value="double">Double</option>
+                    <option value="queen">Queen</option>
+                    <option value="king">King</option>
+                    <option value="twin">Twin</option>
+                    <option value="bunk">Bunk</option>
+                    <option value="sofa_bed">Sofa bed</option>
+                    <option value="air_mattress">air mattress</option>
                   </select>
                 </div>
               </div>
@@ -181,28 +177,10 @@ export default function CreateRoomPage() {
                 </div>
               </div>
 
-              {/* ADULTS */}
+              {/* MAX CHILDREN */}
               <div>
                 <label className="mb-2 block text-sm font-medium text-gray-700">
-                  Adults
-                </label>
-
-                <input
-                  type="number"
-                  min="1"
-                  placeholder="e.g. 2"
-                  className="h-14 w-full rounded-2xl border border-gray-200 bg-gray-50 px-4 text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-yellow-500 focus:bg-white"
-                />
-
-                <p className="mt-2 text-xs text-gray-400">
-                  Maximum number of adults allowed.
-                </p>
-              </div>
-
-              {/* CHILDREN */}
-              <div>
-                <label className="mb-2 block text-sm font-medium text-gray-700">
-                  Children
+                  Maximum Children
                 </label>
 
                 <input
@@ -215,26 +193,6 @@ export default function CreateRoomPage() {
                 <p className="mt-2 text-xs text-gray-400">
                   Maximum number of children allowed.
                 </p>
-              </div>
-
-              {/* ROOM SIZE */}
-              <div>
-                <label className="mb-2 block text-sm font-medium text-gray-700">
-                  Room Size
-                </label>
-
-                <div className="flex gap-3">
-                  <input
-                    type="number"
-                    min="1"
-                    placeholder="e.g. 45"
-                    className="h-14 w-full rounded-2xl border border-gray-200 bg-gray-50 px-4 text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-yellow-500 focus:bg-white"
-                  />
-
-                  <div className="flex h-14 items-center rounded-2xl border border-gray-200 bg-gray-50 px-5 text-sm text-gray-500">
-                    m²
-                  </div>
-                </div>
               </div>
             </div>
 
