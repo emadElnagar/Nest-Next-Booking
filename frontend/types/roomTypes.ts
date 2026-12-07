@@ -7,4 +7,7 @@ export type RoomType = {
   description: string;
   amenities: string[];
   images: string[];
+  rooms: [];
 };
+
+export type CreateRoomType = Omit<RoomType, "rooms">;
