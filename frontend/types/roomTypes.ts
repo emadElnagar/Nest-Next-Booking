@@ -11,3 +11,5 @@ export type RoomType = {
 };
 
 export type CreateRoomType = Omit<RoomType, "rooms">;
+
+export type UpdateRoomType = Partial<CreateRoomType>;
