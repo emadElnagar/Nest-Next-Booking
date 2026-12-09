@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 import {
+  BedSingle,
   BedDouble,
   CalendarCheck,
   ChevronLeft,
@@ -28,6 +29,11 @@ const menuItems = [
     label: "Dashboard",
     href: "/admin",
     icon: LayoutDashboard,
+  },
+  {
+    label: "Room Types",
+    href: "/admin/room-types",
+    icon: BedSingle,
   },
   {
     label: "Rooms",
