@@ -59,7 +59,7 @@ export default function CreateRoomPage() {
         {/* HEADER */}
         <div className="mb-8">
           <Link
-            href="/admin/rooms"
+            href="/admin/room-types"
             className="mb-3 inline-flex items-center gap-2 text-sm text-gray-500 transition hover:text-yellow-600"
           >
             <ArrowLeft size={16} />
@@ -70,7 +70,9 @@ export default function CreateRoomPage() {
             Create New Room Type
           </h1>
 
-          <p className="mt-2 text-gray-500">Add a new room to your hotel.</p>
+          <p className="mt-2 text-gray-500">
+            Add a new room type to your hotel.
+          </p>
         </div>
 
         <form className="space-y-6">
