@@ -47,4 +47,5 @@ export const {
   useGetAllRoomsQuery,
   useGetRoomQuery,
   useUpdateRoomMutation,
+  useDeleteRoomMutation,
 } = roomsApi;
