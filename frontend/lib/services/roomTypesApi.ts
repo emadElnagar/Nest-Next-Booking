@@ -3,6 +3,16 @@ import { RoomType } from "@/types/roomTypes";
 
 export const roomTypesApi = api.injectEndpoints({
   endpoints: (builder) => ({
+    // Create a new room type
+    createRoomType: builder.mutation<RoomType, Partial<RoomType>>({
+      query: (roomType: Partial<RoomType>) => ({
+        url: "/room-types",
+        method: "POST",
+        body: roomType,
+      }),
+      invalidatesTags: [{ type: "RoomTypes", id: "LIST" }],
+    }),
+
     // Get all room types
     getAllRoomTypes: builder.query<RoomType[], void>({
       query: () => "/room-types",
@@ -21,4 +31,5 @@ export const roomTypesApi = api.injectEndpoints({
   overrideExisting: false,
 });
 
-export const { useGetAllRoomTypesQuery } = roomTypesApi;
+export const { useGetAllRoomTypesQuery, useCreateRoomTypeMutation } =
+  roomTypesApi;
