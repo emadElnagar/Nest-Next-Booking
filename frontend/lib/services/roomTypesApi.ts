@@ -27,9 +27,18 @@ export const roomTypesApi = api.injectEndpoints({
             ]
           : [{ type: "RoomTypes" as const, id: "LIST" }],
     }),
+
+    // Get a single room type
+    getRoomType: builder.query<RoomType, string>({
+      query: (id) => `/room-types/${id}`,
+      providesTags: (_result, _error, id) => [{ type: "RoomTypes", id }],
+    }),
   }),
   overrideExisting: false,
 });
 
-export const { useGetAllRoomTypesQuery, useCreateRoomTypeMutation } =
-  roomTypesApi;
+export const {
+  useGetAllRoomTypesQuery,
+  useCreateRoomTypeMutation,
+  useGetRoomTypeQuery,
+} = roomTypesApi;
