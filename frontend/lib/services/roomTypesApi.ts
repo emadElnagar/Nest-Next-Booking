@@ -33,6 +33,22 @@ export const roomTypesApi = api.injectEndpoints({
       query: (id) => `/room-types/${id}`,
       providesTags: (_result, _error, id) => [{ type: "RoomTypes", id }],
     }),
+
+    // Update a room type
+    updateRoomType: builder.mutation<
+      RoomType,
+      { id: string; data: Partial<RoomType> }
+    >({
+      query: ({ id, data }) => ({
+        url: `/room-types/${id}`,
+        method: "PATCH",
+        body: data,
+      }),
+      invalidatesTags: (_result, _error, { id }) => [
+        { type: "RoomTypes", id },
+        { type: "RoomTypes", id: "LIST" },
+      ],
+    }),
   }),
   overrideExisting: false,
 });
@@ -41,4 +57,5 @@ export const {
   useGetAllRoomTypesQuery,
   useCreateRoomTypeMutation,
   useGetRoomTypeQuery,
+  useUpdateRoomTypeMutation,
 } = roomTypesApi;
