@@ -4,6 +4,6 @@ import { baseQueryWithReauth } from "../baseQueryWithReauth";
 export const api = createApi({
   reducerPath: "api",
   baseQuery: baseQueryWithReauth,
-  tagTypes: ["Users", "Auth"],
+  tagTypes: ["Users", "Auth", "Rooms", "RoomTypes"],
   endpoints: () => ({}),
 });
