@@ -49,6 +49,18 @@ export const roomTypesApi = api.injectEndpoints({
         { type: "RoomTypes", id: "LIST" },
       ],
     }),
+
+    // Delete a room type
+    deleteRoomType: builder.mutation({
+      query: (id: string) => ({
+        url: `/room-types/${id}`,
+        method: "DELETE",
+      }),
+      invalidatesTags: (_result, _error, id) => [
+        { type: "RoomTypes", id },
+        { type: "RoomTypes", id: "LIST" },
+      ],
+    }),
   }),
   overrideExisting: false,
 });
@@ -58,4 +70,5 @@ export const {
   useCreateRoomTypeMutation,
   useGetRoomTypeQuery,
   useUpdateRoomTypeMutation,
+  useDeleteRoomTypeMutation,
 } = roomTypesApi;
