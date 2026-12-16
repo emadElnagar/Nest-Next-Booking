@@ -274,21 +274,21 @@ export default function AdminSidebar({
           {/* LOGOUT */}
           <button
             title={collapsed ? "Logout" : undefined}
+            onClick={handleLogout}
+            disabled={logoutLoading}
             className={`
-              flex w-full items-center rounded-xl
-              text-red-500 transition hover:bg-red-50
-              ${collapsed ? "justify-center px-3 py-3" : "gap-3 px-3 py-3"}
-            `}
+    flex w-full items-center rounded-xl
+    text-red-500 transition hover:bg-red-50
+    disabled:cursor-not-allowed disabled:opacity-50
+    ${collapsed ? "justify-center px-3 py-3" : "gap-3 px-3 py-3"}
+  `}
           >
             <LogOut size={20} />
 
             {!collapsed && (
-              <button
-                className="text-sm font-medium cursor-pointer"
-                onClick={handleLogout}
-              >
+              <span className="text-sm font-medium">
                 {logoutLoading ? "Logging out..." : "Logout"}
-              </button>
+              </span>
             )}
           </button>
         </div>
