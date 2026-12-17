@@ -32,9 +32,6 @@ export class Room {
   @JoinColumn({ name: 'roomTypeId' })
   roomType: RoomType;
 
-  @Column({ type: 'uuid' })
-  roomTypeId: string;
-
   @Column({
     type: 'enum',
     enum: RoomStatus,
